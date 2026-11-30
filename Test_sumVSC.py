@@ -15,6 +15,5 @@ class TestSum(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 
-#Describe Test Results
-#
-#
+#The test confirmed whether or not the method functions correctly. 
+#Returned OK and the test ran in 0 seconds.
